@@ -98,12 +98,6 @@
 
 ---
 
-### Docker images
-
-**[taek2/alpine-jdk-gxx](https://hub.docker.com/r/taek2/alpine-jdk-gxx)** — <a href="https://hub.docker.com/r/taek2/alpine-jdk-gxx"><img alt="Docker Pulls" src="https://img.shields.io/badge/Pulls-10k%2B-2496ED?logo=docker&logoColor=white">
-
----
-
 ### Side Projects
 
 **[BoardScore](https://board-score.pages.dev/)** — <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black"> <img alt="Cloudflare Pages" src="https://img.shields.io/badge/Cloudflare%20Pages-F38020?logo=cloudflarepages&logoColor=white">
@@ -118,6 +112,12 @@ KTX 취소표 예매 자동화 도구. Selenium 자동 예매 워크플로우, F
 **[AI Dress Up - Build with AI GDG Hackathon](https://ai-outfit-builder.vercel.app/)** — <img alt="Next.js" src="https://img.shields.io/badge/Next.js-black?logo=nextdotjs&logoColor=white"> <img alt="Gemini" src="https://img.shields.io/badge/Gemini-8E75B2?logo=googlegemini&logoColor=white"> <img alt="SQLite" src="https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white">
 
 자연어 프롬프트 기반 패션 생성, "엄마 AI"가 스타일을 평가해 재미있는 피드백을 제공하는 해커톤 프로젝트. 이미지 생성·분석 LLM 연동, Next.js 웹 서비스 배포  
+
+---
+
+### Docker images
+
+**[taek2/alpine-jdk-gxx](https://hub.docker.com/r/taek2/alpine-jdk-gxx)** — <a href="https://hub.docker.com/r/taek2/alpine-jdk-gxx"><img alt="Docker Pulls" src="https://img.shields.io/badge/Pulls-10k%2B-2496ED?logo=docker&logoColor=white">
 
 ---
 
