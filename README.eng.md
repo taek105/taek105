@@ -30,14 +30,14 @@
 </td>
 </tr>
 
-<tr>
+<!-- <tr>
 <td>Added versioning for RAG pipelines and support for restoring the exact pipeline version used in past runs</td>
 <td>
 
 [#19834](https://github.com/infiniflow/ragflow/pull/19834) `open`
 
 </td>
-</tr>
+</tr> -->
 
 <tr>
 <td>Fixed dataset language settings to be passed consistently through parsed document image-description paths</td>
